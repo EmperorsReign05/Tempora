@@ -3,7 +3,7 @@ from tempora.parsers.regex_parser import RegexParser
 from tempora.config.settings import Config
 from tempora.reporting.reporter import Reporter
 
-__version__ = "2.0.0"
+__version__ = "2.0.6"
 __all__ = ["TemporaAnalyzer", "RegexParser", "Config", "analyze"]
 
 
